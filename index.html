@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#020606" />
+    <title>机械骇客 / MECH HACKER</title>
+    <script type="module" crossorigin src="./assets/index-Cc7T8wqg.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D44cOYdi.css">
+  </head>
+  <body>
+    <div id="app">
+      <div id="viewport">
+        <canvas id="gl-canvas"></canvas>
+        <canvas id="fx-canvas"></canvas>
+        <div id="post-overlays"></div>
+        <div id="hud"></div>
+        <div id="screen-ui"></div>
+        <div id="unlock-banner" class="unlock-banner" role="status" aria-live="polite"></div>
+        <div id="touch-ui" role="region" aria-label="Touch controls"></div>
+      </div>
+      <div id="letterbox"></div>
+    </div>
+    <div id="rotate-overlay" role="dialog" aria-modal="true">
+      <div class="rotate-phone" aria-hidden="true">
+        <span class="rotate-arrow"></span>
+        <span class="rotate-body"></span>
+      </div>
+      <h2 id="rotate-title">请横屏游玩</h2>
+      <p id="rotate-sub">把手机横过来，触屏按键和摇杆会自动出现。</p>
+      <p id="rotate-note">若已锁定竖屏，请先关闭系统方向锁定。</p>
+      <button type="button" id="rotate-full">横屏并全屏</button>
+    </div>
+  </body>
+</html>
