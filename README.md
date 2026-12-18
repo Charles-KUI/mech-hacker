@@ -1,8 +1,12 @@
-﻿# 机械骇客 / MECH HACKER
+# 机械骇客 / MECH HACKER
 
 > 90 年代复古漫画赛博朋克 · 3D 网页互动 Demo · **第一章「零点重播 / The Zero Hour」**
 
-**在线游玩：** https://charles-kui.github.io/mech-hacker/
+**在线游玩（主链接）：** https://mech-hacker.netlify.app/
+
+**备用链接（GitHub Pages）：** https://charles-kui.github.io/mech-hacker/
+
+> 主站由 Netlify 自动部署本仓库 `main` 分支；推送到 `main` 后会自动重新发布。GitHub Pages 作为备用同时可用。
 
 1999 年，新湾。眠灯公司管着整座城市的夜晚。夜班工程师阿岚翻到一份记录公司阴谋的旧档案，随后被抓走、仓库被封死；公司决定今晚十二点提前启动“重播计划”。仓库里的“活体硬盘”零，十二点一到就会被当成废料销毁——唯一帮过他的阿岚，把证据藏进了零的脑子里。零唯一能靠的，是那双能黑进电子设备的眼睛。
 
@@ -31,6 +35,7 @@
 
 ## 说明
 
-- 本仓库是可直接运行的网页版游戏（v0.5.9 构建）；全部资源使用相对路径，可直接部署到 GitHub Pages。
+- 本仓库是可直接运行的网页版游戏（v0.5.9 构建）；全部资源使用相对路径，可直接部署到 Netlify / GitHub Pages。
+- 部署：Netlify 站点 `mech-hacker`（主链接，自动跟随 `main`）+ GitHub Pages（备用，`main /`）。更新时保留 `.nojekyll` 与 README。
 - 游戏仍在迭代；欢迎反馈操作、难度与文案问题。
 - 这是一个未签名的学生/个人 Demo 项目；Steam 页面、发售日与价格均未确定。
