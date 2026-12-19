@@ -1,0 +1,17 @@
+{
+  "name": "机械骇客 / MECH HACKER",
+  "short_name": "机械骇客",
+  "description": "复古赛博朋克漫画冒险 · 钻进机器，把真相播出去。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#020606",
+  "theme_color": "#020606",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
